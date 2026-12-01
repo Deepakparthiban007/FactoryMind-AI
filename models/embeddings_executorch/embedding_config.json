@@ -1,0 +1,14 @@
+{
+    "model_name": "all-MiniLM-L6-v2",
+    "backend": "XNNPACK",
+    "precision": "float32",
+    "max_seq_length": 256,
+    "embedding_dimension": 384,
+    "pooling": "mean",
+    "normalize_embeddings": true,
+    "input_order": [
+        "input_ids",
+        "attention_mask",
+        "token_type_ids"
+    ]
+}

@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>FactoryMind AI</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link rel="stylesheet" href="/static/sensors.css?v=1">
+</head>
+
+<body>
+
+<!-- ======================================================
+     SIDEBAR
+======================================================= -->
+
+<div class="sidebar">
+
+    <div class="brand">
+
+        <div class="brand-icon">F</div>
+
+        <div>
+
+            <h2>FactoryMind</h2>
+
+            <span>INDUSTRIAL INTELLIGENCE</span>
+
+        </div>
+
+    </div>
+
+    <div class="menu-label">WORKSPACE</div>
+
+    <div class="nav-item active">
+
+        ◈ &nbsp; Overview
+
+    </div>
+
+    <div class="nav-item">
+
+        ▣ &nbsp; Live Inspection
+
+    </div>
+
+    <div class="nav-item">
+
+        ▤ &nbsp; Quality Analytics
+
+    </div>
+
+    <div class="nav-item">
+
+        ◉ &nbsp; AI Reports
+
+    </div>
+
+    <div class="nav-item">
+
+        ⌕ &nbsp; Knowledge Assistant
+
+    </div>
+
+    <div class="menu-label">SYSTEM</div>
+
+    <div class="nav-item">
+
+        ⚙ &nbsp; Settings
+
+    </div>
+
+    <div class="sidebar-bottom">
+
+        <div class="online-dot"></div>
+
+        SYSTEM INTERFACE ONLINE
+
+    </div>
+
+</div>
+
+
+<!-- ======================================================
+     MAIN DASHBOARD
+======================================================= -->
+
+<main class="main">
+
+    <header>
+
+        <div>
+
+            <h1>Factory Overview</h1>
+
+            <p>
+                Industrial monitoring and AI-powered
+                quality intelligence
+            </p>
+
+        </div>
+
+        <div class="header-right">
+
+            <span class="status-pill">
+
+                <span class="online-dot"></span>
+
+                SYSTEM ONLINE
+
+            </span>
+
+            <span id="clock">--:--:--</span>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==================================================
+         WELCOME SECTION
+    =================================================== -->
+
+    <section class="welcome">
+
+        <div>
+
+            <span class="eyebrow">
+
+                FACTORYMIND INTELLIGENCE PLATFORM
+
+            </span>
+
+            <h2>Manufacturing Intelligence Dashboard</h2>
+
+            <p>
+                Monitor inspection reports, identify quality
+                trends and access AI-generated manufacturing
+                insights.
+            </p>
+
+        </div>
+
+        <div class="welcome-symbol">FM</div>
+
+    </section>
+
+
+    <!-- ==================================================
+         INSPECTION OVERVIEW
+    =================================================== -->
+
+    <section class="section-heading">
+
+        <div>
+
+            <h2>Inspection Overview</h2>
+
+            <p>Latest available computer vision report</p>
+
+        </div>
+
+        <span
+            id="inspection-status"
+            class="status-pill"
+        >
+
+            WAITING FOR DATA
+
+        </span>
+
+    </section>
+
+
+    <!-- ==================================================
+         LIVE INSPECTION CONTROL
+    =================================================== -->
+
+    <section
+        class="panel"
+        style="margin-bottom:24px;"
+    >
+
+        <div class="panel-heading">
+
+            <div>
+
+                <h3>Live Inspection Control</h3>
+
+                <p>
+                    Start or stop the computer vision
+                    inspection worker
+                </p>
+
+            </div>
+
+            <span
+                id="worker-status"
+                class="status-pill"
+            >
+
+                STOPPED
+
+            </span>
+
+        </div>
+
+
+        <!-- CAMERA SETTINGS -->
+
+        <div style="
+            display:flex;
+            gap:12px;
+            flex-wrap:wrap;
+            align-items:end;
+            margin:20px 0;
+        ">
+
+            <label>
+
+                Camera index
+
+                <input
+                    id="camera-index"
+                    type="number"
+                    min="0"
+                    max="10"
+                    value="0"
+                    style="
+                        display:block;
+                        padding:10px;
+                        margin-top:6px;
+                        width:100px;
+                    "
+                >
+
+            </label>
+
+
+            <label>
+
+                Report interval (seconds)
+
+                <input
+                    id="window-seconds"
+                    type="number"
+                    min="1"
+                    max="300"
+                    value="5"
+                    style="
+                        display:block;
+                        padding:10px;
+                        margin-top:6px;
+                        width:120px;
+                    "
+                >
+
+            </label>
+
+
+            <label>
+
+                Confidence threshold
+
+                <input
+                    id="confidence-threshold"
+                    type="number"
+                    min="0"
+                    max="1"
+                    step="0.05"
+                    value="0.70"
+                    style="
+                        display:block;
+                        padding:10px;
+                        margin-top:6px;
+                        width:120px;
+                    "
+                >
+
+            </label>
+
+
+            <button
+                id="start-inspection"
+                type="button"
+                style="
+                    padding:11px 20px;
+                    cursor:pointer;
+                "
+            >
+
+                Start Inspection
+
+            </button>
+
+
+            <button
+                id="stop-inspection"
+                type="button"
+                style="
+                    padding:11px 20px;
+                    cursor:pointer;
+                "
+                disabled
+            >
+
+                Stop Inspection
+
+            </button>
+
+        </div>
+
+
+        <p id="inspection-message">
+
+            Inspection has not started.
+
+        </p>
+
+
+        <!-- ==================================================
+             LIVE AI INFERENCE RESULTS
+        =================================================== -->
+
+        <div
+            class="panel-heading"
+            style="margin-top:24px;"
+        >
+
+            <div>
+
+                <h3>Live AI Inference</h3>
+
+                <p>
+                    Background ExecuTorch computer vision results
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="component-row">
+
+            <span>Current prediction</span>
+
+            <strong id="live-prediction">
+
+                N/A
+
+            </strong>
+
+        </div>
+
+
+        <div class="component-row">
+
+            <span>Confidence</span>
+
+            <strong id="live-confidence">
+
+                0%
+
+            </strong>
+
+        </div>
+
+
+        <div class="component-row">
+
+            <span>Inference time</span>
+
+            <strong id="live-inference-time">
+
+                0 ms
+
+            </strong>
+
+        </div>
+
+
+        <div class="component-row">
+
+            <span>AI FPS</span>
+
+            <strong id="live-fps">
+
+                0
+
+            </strong>
+
+        </div>
+
+
+        <div class="component-row">
+
+            <span>Camera</span>
+
+            <strong id="camera-status">
+
+                NOT CONNECTED
+
+            </strong>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         INSPECTION METRICS
+    =================================================== -->
+
+    <section class="metrics">
+
+        <div class="metric-card">
+
+            <span class="metric-label">
+
+                TOTAL FRAMES
+
+            </span>
+
+            <h2 id="total-frames">0</h2>
+
+            <span class="metric-description">
+
+                Frames in latest report
+
+            </span>
+
+        </div>
+
+
+        <div class="metric-card">
+
+            <span class="metric-label">
+
+                OK PREDICTIONS
+
+            </span>
+
+            <h2 id="ok-count">0</h2>
+
+            <span class="metric-description">
+
+                Classified as OK
+
+            </span>
+
+        </div>
+
+
+        <div class="metric-card">
+
+            <span class="metric-label">
+
+                DEFECT PREDICTIONS
+
+            </span>
+
+            <h2 id="defect-count">0</h2>
+
+            <span class="metric-description">
+
+                Classified as defects
+
+            </span>
+
+        </div>
+
+
+        <div class="metric-card">
+
+            <span class="metric-label">
+
+                UNCERTAIN
+
+            </span>
+
+            <h2 id="uncertain-count">0</h2>
+
+            <span class="metric-description">
+
+                Uncertain predictions
+
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         QUALITY DISTRIBUTION
+    =================================================== -->
+
+    <section class="content-grid">
+
+        <div class="panel">
+
+            <div class="panel-heading">
+
+                <div>
+
+                    <h3>Quality Distribution</h3>
+
+                    <p>Latest inspection results</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="quality-row">
+
+                <span>OK</span>
+
+                <strong id="ok-percent">0%</strong>
+
+            </div>
+
+            <div class="progress">
+
+                <div
+                    id="ok-bar"
+                    class="progress-fill ok"
+                ></div>
+
+            </div>
+
+
+            <div class="quality-row">
+
+                <span>Defects</span>
+
+                <strong id="defect-percent">0%</strong>
+
+            </div>
+
+            <div class="progress">
+
+                <div
+                    id="defect-bar"
+                    class="progress-fill defect"
+                ></div>
+
+            </div>
+
+
+            <div class="quality-row">
+
+                <span>Uncertain</span>
+
+                <strong id="uncertain-percent">0%</strong>
+
+            </div>
+
+            <div class="progress">
+
+                <div
+                    id="uncertain-bar"
+                    class="progress-fill uncertain"
+                ></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==================================================
+             SYSTEM COMPONENTS
+        =================================================== -->
+
+        <div class="panel">
+
+            <div class="panel-heading">
+
+                <div>
+
+                    <h3>System Components</h3>
+
+                    <p>Application availability</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="component-row">
+
+                <span>Dashboard API</span>
+
+                <span class="component-status">
+
+                    ONLINE
+
+                </span>
+
+            </div>
+
+
+            <div class="component-row">
+
+                <span>CV Report Storage</span>
+
+                <span
+                    id="cv-storage-status"
+                    class="component-status"
+                >
+
+                    CHECKING
+
+                </span>
+
+            </div>
+
+
+            <div class="component-row">
+
+                <span>LLM Reports</span>
+
+                <span
+                    id="llm-status"
+                    class="component-status"
+                >
+
+                    CHECKING
+
+                </span>
+
+            </div>
+
+
+            <div class="component-row">
+
+                <span>Camera Inspection</span>
+
+                <span
+                    id="camera-component-status"
+                    class="component-status muted"
+                >
+
+                    NOT STARTED
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==================================================
+         LATEST AI REPORT
+    =================================================== -->
+
+    <section class="panel report-panel">
+
+        <div class="panel-heading">
+
+            <div>
+
+                <h3>Latest AI Report</h3>
+
+                <p id="report-filename">
+
+                    Waiting for generated report
+
+                </p>
+
+            </div>
+
+            <span class="ai-tag">
+
+                LOCAL AI
+
+            </span>
+
+        </div>
+
+
+        <pre id="report-content">No AI report available yet.</pre>
+
+    </section>
+
+
+    <!-- ==================================================
+         FOOTER
+    =================================================== -->
+
+    <footer>
+
+        FactoryMind AI &nbsp; | &nbsp;
+
+        Local Industrial Intelligence Platform
+
+        <span id="last-updated">
+
+            Waiting for data...
+
+        </span>
+
+    </footer>
+
+</main>
+
+
+<script src="/static/app.js?v=3"></script>
+
+    <script src="/static/sensors.js?v=2"></script>
+</body>
+
+</html>

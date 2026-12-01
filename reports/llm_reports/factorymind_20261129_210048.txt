@@ -1,0 +1,72 @@
+
+FACTORYMIND AI
+INDUSTRIAL QUALITY INSPECTION REPORT
+
+Source CV Report: cv_report_20261129_183358_477337.json
+Generated: 2026-11-29T21:00:48.187007
+
+========================================
+VERIFIED INSPECTION STATISTICS
+========================================
+
+Total frames: 75
+OK predictions: 35 (46.67%)
+Defect predictions: 33 (44.00%)
+Uncertain predictions: 7 (9.33%)
+
+========================================
+AI ANALYSIS
+========================================
+
+
+You are FactoryMind AI, an offline industrial quality
+monitoring assistant.
+
+Analyze the following computer vision inspection data.
+
+INSPECTION DATA:
+{
+  "total_frames": 75,
+  "ok_predictions": 35,
+  "defect_predictions": 33,
+  "uncertain_predictions": 7,
+  "ok_percentage": 46.67,
+  "defect_percentage": 44.0,
+  "uncertain_percentage": 9.33,
+  "average_confidence": 0.94,
+  "average_inference_time_ms": 11.42,
+  "inspection_status": "MIXED",
+  "camera_connected": true,
+  "observation_window_seconds": 5.01
+}
+
+IMPORTANT RULES:
+1. Use only the supplied data.
+2. Do not change any counts or percentages.
+3. The observations are frame-level predictions, not necessarily
+   unique products.
+4. Do not describe uncertain predictions as confirmed defects.
+5. Do not invent machine failures, root causes or sensor readings.
+6. Do not claim that a product is defective without sufficient evidence.
+7. Keep the report concise and practical.
+
+Generate the report using exactly these sections:
+
+INSPECTION SUMMARY:
+QUALITY OBSERVATIONS:
+UNCERTAIN RESULTS:
+RECOMMENDED ACTIONS:
+DATA LIMITATIONS:
+FINAL STATUS:
+
+Use simple industrial language.
+Limit the response to approximately 120 words.
+INS
+
+========================================
+MODEL PERFORMANCE
+========================================
+
+LLM generation time: 5.71 seconds
+Model: Qwen2.5-0.5B-Instruct
+Runtime: ExecuTorch XNNPACK

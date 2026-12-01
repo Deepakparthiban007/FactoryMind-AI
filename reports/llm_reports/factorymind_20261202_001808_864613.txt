@@ -1,0 +1,58 @@
+=================================================================
+FACTORYMIND AI
+INDUSTRIAL QUALITY INSPECTION REPORT
+=================================================================
+
+Generated: 2026-12-02T00:18:08.864739+05:30
+Source CV report: cv_report_20261202_001528_612604.json
+Observation timestamp: 2026-12-02T00:15:28+05:30
+
+1. VERIFIED INSPECTION STATISTICS
+-----------------------------------------------------------------
+Observation window: 5.1 seconds
+Total frames: 75
+OK predictions: 67 (89.33%)
+Defect predictions: 8 (10.67%)
+Uncertain predictions: 0 (0.00%)
+Average confidence: 0.9959
+Average CV inference latency: 22.25 ms
+Inspection status: MIXED
+
+2. QUALITY OBSERVATION
+-----------------------------------------------------------------
+The vision model produced suspected defect predictions. Physical inspection is required to confirm actual product defects.
+
+3. AI-GENERATED ANALYSIS (UNVERIFIED)
+-----------------------------------------------------------------
+Quality observation: Check the alignment of the indicator with the axis being checked.
+Verification action: Check the alignment of the indicator with the axis being checked.
+Limitation: The indicator should be parallel to the axis being checked for accurate readings.
+
+4. RETRIEVED DOCUMENT SOURCES
+-----------------------------------------------------------------
+[1] english---mechanical-service-manual---2010.pdf | Page: 10 | Similarity: 0.4406
+[2] english---mill-ngc---operator's-manual---2024.pdf | Page: 6 | Similarity: 0.4067
+
+Retrieved sources are candidates for reference.
+They do not independently validate AI claims.
+
+5. DATA LIMITATIONS
+-----------------------------------------------------------------
+Predictions represent frames, not unique products.
+Uncertain predictions are not confirmed defects.
+No machine fault or root cause has been diagnosed.
+No sensor measurements are included.
+AI recommendations require human verification.
+
+6. MODEL PERFORMANCE
+-----------------------------------------------------------------
+Retrieval time: 0.474 seconds
+LLM generation time: 158.48 seconds
+CV: MobileNetV3-Small
+Embedding: all-MiniLM-L6-v2
+LLM: Qwen2.5-0.5B-Instruct (quantized V2)
+Runtime: ExecuTorch
+Backend: XNNPACK
+Processing: Local / Offline
+
+=================================================================

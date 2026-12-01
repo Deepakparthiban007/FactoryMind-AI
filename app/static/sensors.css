@@ -1,0 +1,142 @@
+
+/* ==========================================================
+   FACTORYMIND AI - SENSOR MONITORING
+   ========================================================== */
+
+.sensor-section {
+    margin-top: 32px;
+    margin-bottom: 24px;
+}
+
+.sensor-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.sensor-metrics .metric-card h2 {
+    font-size: clamp(18px, 2vw, 27px);
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+}
+
+.sensor-metrics .metric-card {
+    min-width: 0;
+}
+
+.sensor-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    padding: 5px 9px;
+    font-size: 10px;
+    font-weight: 600;
+    background: #263448;
+    color: #a0a9b6;
+}
+
+.sensor-online {
+    color: #40d49a;
+    background: #142b24;
+}
+
+.sensor-warning {
+    color: #e6b84d;
+    background: #332a18;
+}
+
+.sensor-danger {
+    color: #f06464;
+    background: #351e25;
+}
+
+.sensor-muted {
+    color: #a0a9b6;
+    background: #263448;
+}
+
+.sensor-chart {
+    display: block;
+    width: 100%;
+    height: 220px;
+}
+
+.sensor-chart-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 14px;
+    border-top: 1px solid #263448;
+    color: #8292a7;
+    font-size: 11px;
+}
+
+.sensor-chart-footer strong {
+    color: #d4e4f8;
+    font-weight: 500;
+}
+
+.sensor-axis-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid #263243;
+    color: #aebbd0;
+    font-size: 12px;
+}
+
+.sensor-axis-row strong {
+    color: #79b5ff;
+    font-size: 14px;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+
+.sensor-error-message {
+    color: #e6b84d;
+    font-size: 11px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin-top: 14px;
+}
+
+.sensor-note {
+    margin-top: 24px;
+    padding: 14px;
+    background: #101722;
+    border: 1px solid #263448;
+    border-radius: 6px;
+    color: #8292a7;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.sensor-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #65758b;
+    font-size: 11px;
+    padding: 12px 0;
+}
+
+@media (max-width: 1100px) {
+
+    .sensor-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .sensor-metrics {
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,56 @@
+=================================================================
+FACTORYMIND AI
+INDUSTRIAL QUALITY INSPECTION REPORT
+=================================================================
+
+Generated: 2026-11-30T23:27:45.095122+05:30
+Source CV report: cv_report_20261130_220330_977165.json
+Observation timestamp: 2026-11-30T22:03:30+05:30
+
+1. VERIFIED INSPECTION STATISTICS
+-----------------------------------------------------------------
+Observation window: 5.06 seconds
+Total frames: 38
+OK predictions: 38 (100.00%)
+Defect predictions: 0 (0.00%)
+Uncertain predictions: 0 (0.00%)
+Average confidence: 0.9786
+Average CV inference latency: 20.46 ms
+Inspection status: OK
+
+2. QUALITY OBSERVATION
+-----------------------------------------------------------------
+All recorded frames were classified as OK. This does not establish that every product is defect-free.
+
+3. AI-GENERATED ANALYSIS (UNVERIFIED)
+-----------------------------------------------------------------
+Frames should be organized and protected from damage. Equipment should be cleaned when not in use. Document standards and operating procedures should be reviewed.
+
+4. RETRIEVED DOCUMENT SOURCES
+-----------------------------------------------------------------
+[1] amo_motors_sourcebook_web.pdf | Page: 56 | Similarity: 0.5414
+[2] amo_motors_sourcebook_web.pdf | Page: 56 | Similarity: 0.5118
+
+Retrieved sources are candidates for reference.
+They do not independently validate AI claims.
+
+5. DATA LIMITATIONS
+-----------------------------------------------------------------
+Predictions represent frames, not unique products.
+Uncertain predictions are not confirmed defects.
+No machine fault or root cause has been diagnosed.
+No sensor measurements are included.
+AI recommendations require human verification.
+
+6. MODEL PERFORMANCE
+-----------------------------------------------------------------
+Retrieval time: 0.697 seconds
+LLM generation time: 213.41 seconds
+CV: MobileNetV3-Small
+Embedding: all-MiniLM-L6-v2
+LLM: Qwen2.5-0.5B-Instruct (quantized V2)
+Runtime: ExecuTorch
+Backend: XNNPACK
+Processing: Local / Offline
+
+=================================================================

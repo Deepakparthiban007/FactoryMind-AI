@@ -1,0 +1,25 @@
+{
+    "system": "FactoryMind AI",
+    "module": "computer_vision",
+    "timestamp": "2026-12-02T00:17:16+05:30",
+    "observation_window_seconds": 5.04,
+    "inspection_summary": {
+        "total_frames": 51,
+        "ok_predictions": 19,
+        "defect_predictions": 31,
+        "uncertain_predictions": 1,
+        "ok_percentage": 37.25,
+        "defect_percentage": 60.78,
+        "uncertain_percentage": 1.96
+    },
+    "prediction_statistics": {
+        "average_confidence": 0.9667,
+        "average_inference_time_ms": 20.54
+    },
+    "dominant_prediction": "def_front",
+    "inspection_status": "MIXED",
+    "data_quality": {
+        "camera_connected": true,
+        "valid_frames": 51
+    }
+}

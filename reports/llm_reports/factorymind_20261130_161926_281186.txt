@@ -1,0 +1,246 @@
+======================================================================
+FACTORYMIND AI - COMBINED REPORT
+======================================================================
+
+CV source file: cv_report_20261130_065815_271388.json
+
+PYTHON-CALCULATED CV STATISTICS
+----------------------------------------------------------------------
+{
+    "timestamp": "2026-11-30T06:58:15+05:30",
+    "observation_window_seconds": 5.11,
+    "total_frames": 51,
+    "ok_predictions": 51,
+    "defect_predictions": 0,
+    "uncertain_predictions": 0,
+    "ok_percentage": 100.0,
+    "defect_percentage": 0.0,
+    "uncertain_percentage": 0.0,
+    "average_confidence": 0.971,
+    "average_inference_time_ms": 22.18,
+    "dominant_prediction": "ok_front",
+    "inspection_status": "OK",
+    "camera_connected": true,
+    "valid_frames": 51
+}
+
+QWEN GENERATED ANALYSIS
+----------------------------------------------------------------------
+
+You are FactoryMind AI, an industrial quality and maintenance documentation assistant.
+
+You have received:
+1. Computer vision inspection observations.
+2. Retrieved factory documentation.
+
+Analyze them carefully.
+
+COMPUTER VISION OBSERVATIONS:
+{
+    "timestamp": "2026-11-30T06:58:15+05:30",
+    "observation_window_seconds": 5.11,
+    "total_frames": 51,
+    "ok_predictions": 51,
+    "defect_predictions": 0,
+    "uncertain_predictions": 0,
+    "ok_percentage": 100.0,
+    "defect_percentage": 0.0,
+    "uncertain_percentage": 0.0,
+    "average_confidence": 0.971,
+    "average_inference_time_ms": 22.18,
+    "dominant_prediction": "ok_front",
+    "inspection_status": "OK",
+    "camera_connected": true,
+    "valid_frames": 51
+}
+
+RETRIEVED DOCUMENT CONTEXT:
+DOCUMENT 1
+Source: amo_motors_sourcebook_web.pdf
+Page: 56
+Content:
+ctices in the 
+Pacific Northwest, and increasing awareness of ISO 9000 
+quality management standards. Service center managers 
+should be able to point to documents that provide stan-
+dards, operating procedures, and important records. Exam-
+ples are bearing-fit standards, testing procedures, forms for 
+record keeping, and calibration records.
+Determining satisfactory adherence to high-quality work-
+manship standards can be time-consuming. Two methods 
+are available for evaluation: interviews and inspections. 
+Both should be used to an appropriate degree. To ensure 
+a comprehensive evaluation, a “Motor Repair Service 
+Center Checklist” is provided in Appendix D of this 
+sourcebook. It can be completed during the interview and 
+annotated as necessary during a walk-through inspection. 
+The checklist may not be necessary for infrequent custom-
+ers of rewind services, but it does indicate the equipment 
+and practices that are important for high-quality repairs.
+Conducting the Evaluation
+The
+--------------------------------
+
+DOCUMENT 2
+Source: amo_motors_sourcebook_web.pdf
+Page: 56
+Content:
+equipment should be organized, so they can 
+be retrieved and used easily. To maintain their calibra-
+tion, gauges and testing equipment should be put away or 
+protected from damage when they are not in use. Places 
+where bearings and lubricants are stored or installed must 
+be clean because even a small particle can cause prema-
+ture bearing failure.
+Standard Operating Procedures. Finally, it is important 
+for the center to maintain high levels of quality. Ideally, 
+this includes a formal quality management system involv-
+ing third-party inspections and certification. These are still 
+rare, but they may become more commonplace as a result 
+of EASA’s promotion of the EASA-Q quality management 
+system, Advanced Energy’s Proven Excellence certifica-
+tion program, adherence to Green Motors Practices in the 
+Pacific Northwest, and increasing awareness of ISO 9000 
+quality management standards. Service center managers 
+should be able to point to documents that provide stan-
+dards, operating
+--------------------------------
+
+DOCUMENT 3
+Source: amo_motors_sourcebook_web.pdf
+Page: 35
+Content:
+hops should follow. EASA-Q is a 
+service shop evaluation program that parallels the Inter-
+national Organization of Standardization (ISO) 9000 stan-
+dards for best management practices with respect to motor 
+repair quality assurance.
+36 www.eere.energy.gov/manufacturing/tech_deployment/pdfs/repair_ 
+specs_motors.pdf
+37 www.easa.com/sites/default/files/AR100-2010_1010-2.pdf
+38 https://secure.easa.com/resources/cgis/displayitem.cgi?category= 
+8&name=Quality+Assurance&&item=1
+--------------------------------
+
+DOCUMENT 4
+Source: amo_motors_sourcebook_web.pdf
+Page: 35
+Content:
+ating Electrical Apparatus and Electric Motor 
+Repair Specifications.37
+Along with analyzing cost issues to support a motor 
+replacement/repair decision, motor repair quality is an 
+important consideration. The Service Center Evaluation 
+Guide provides useful information on service center qual-
+ity;38 see “Efficiency Opportunity No. 7: Using the Service 
+Center Evaluation Guide.” This guide discusses the attri-
+butes that a motor user should look for in a motor repair 
+service center, and it provides a checklist to help the user 
+perform the evaluation.
+Another source of information regarding motor repair 
+quality is EASA-Q.38 EASA standards contain guidelines 
+for motor repair service shops, and the recommended 
+practice discusses in some detail the minimum practices 
+that motor service shops should follow. EASA-Q is a 
+service shop evaluation program that parallels the Inter-
+national Organization of Standardization (ISO) 9000 stan-
+dards for best management practices with respect to
+--------------------------------
+
+DOCUMENT 5
+Source: amo_motors_sourcebook_web.pdf
+Page: 56
+Content:
+n the part of management to invest in 
+training and education.
+Record Keeping. Motor management is like health care, 
+in that a record of past problems and remedies can be 
+invaluable for diagnosing or preventing new problems and 
+resolving warranty issues. An elaborate computer system 
+may be impressive, but many service centers keep good 
+records on job cards. These can be thorough and retained 
+for many years. So it is important to inquire about the 
+repair center’s record-keeping system.
+Cleanliness. Almost intuitively, we associate cleanliness 
+with good quality management. This is more than a matter 
+of aesthetics because most of the materials and supplies 
+used in a motor service center need to be protected from 
+contamination. Observe the cleanliness of the center. 
+Tools and test equipment should be organized, so they can 
+be retrieved and used easily. To maintain their calibra-
+tion, gauges and testing equipment should be put away or 
+protected from damage when they are not i
+--------------------------------
+
+STRICT RULES:
+
+1. Treat CV results as observations, not confirmed physical product counts. Frames may contain repeated views of the same product.
+
+2. Uncertain predictions are not confirmed defects.
+
+3. Do not invent sensor measurements, machine faults, root causes or machine operating conditions.
+
+4. Do not claim that a CV defect was caused by a machine fault unless evidence establishes that link.
+
+5. Use documentation only when relevant to the observed inspection information.
+
+6. Distinguish documented facts, interpretations, hypotheses and recommendations.
+
+7. Do not invent maintenance procedures, safety thresholds or manufacturer specifications.
+
+8. If documentation does not contain relevant information, explicitly say so.
+
+9. Include document names and page numbers when referring to retrieved information.
+
+10. Keep the report concise and practical.
+
+GENERATE THE REPORT USING THESE SECTIONS:
+
+FACTORYMIND AI REPORT
+
+1. INSPECTION SUMMARY
+Summarize the supplied CV statistics.
+
+2. QUALITY OBSERVATIONS
+Describe what the CV system actually observed.
+
+3. DOCUMENTATION FINDINGS
+Summarize relevant retrieved document information. Mention sources and pages.
+
+4. MAINTENANCE INTERPRETATION
+Explain whether retrieved documents provide relevant maintenance guidance. Do not claim a machine fault has been diagnosed.
+
+5. RECOMMENDED ACTIONS
+Provide evidence-based next steps. Identify recommendations that require human verification.
+
+6. DATA LIMITATIONS
+Mention missing data and uncertainty.
+
+7. FINAL STATUS
+Give a cautious summary based only on available evidence.
+
+REPORT:
+FACTORYMIND AI REPORT
+
+1. INSPECTION SUMMARY
+The CV system observed 51 frames in the inspection window. The CV system correctly predicted 51 defects. The CV system correctly predicted 0% defect percentage. The CV system correctly predicted 0% uncertain percentage. The CV system correctly predicted 100% ok percentage. The CV system correctly predicted 0% defect percentage. The CV system correctly predicted 0% uncertain percentage. The CV system correctly predicted 100% ok percentage.
+
+2. QUALITY OBSERVATIONS
+The CV system observed 51 frames in the inspection window. The CV system correctly predicted 51 defects. The CV system correctly predicted 0% defect percentage. The CV system correctly predicted 0% uncertain percentage. The CV system correctly predicted 100% ok percentage. The CV system correctly predicted 0% defect percentage. The CV system correctly predicted 0% uncertain percentage. The CV system correctly predicted 100% ok percentage.
+
+3. DOCUMENTATION FINDINGS
+The CV system observed 51 frames in the inspection window. The CV system correctly predicted 51 defects. The CV system correctly predicted 0% defect percentage. The CV system correctly predicted 0% uncertain percentage. The CV system correctly predicted 100% ok percentage. The CV system correctly predicted 0% defect percentage. The CV system correctly predicted 0% uncertain percentage. The CV system correctly predicted 100% ok percentage.
+
+4. MAINTENANCE INTERPRETATION
+The CV system correctly predicted 100% ok percentage. The CV system correctly predicted 0% uncertain percentage. The CV system correctly predicted 100% ok percentage. The CV system correctly predicted 0% uncertain percentage. The CV system correctly predicted 100% ok percentage. The CV system correctly predicted 0% uncertain percentage. The CV system correctly predicted 100% ok percentage.
+
+5. RECOMMENDED ACTIONS
+The CV system correctly predicted 100% ok percentage. The CV system correctly predicted 0% uncertain percentage. The CV system correctly predicted 100% ok percentage. The CV system correctly predicted
+
+RETRIEVED DOCUMENT SOURCES
+----------------------------------------------------------------------
+1. amo_motors_sourcebook_web.pdf | Page: 56 | Similarity: 0.5829
+2. amo_motors_sourcebook_web.pdf | Page: 56 | Similarity: 0.5749
+3. amo_motors_sourcebook_web.pdf | Page: 35 | Similarity: 0.5609
+4. amo_motors_sourcebook_web.pdf | Page: 35 | Similarity: 0.4861
+5. amo_motors_sourcebook_web.pdf | Page: 56 | Similarity: 0.4806

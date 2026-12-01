@@ -1,0 +1,9 @@
+{
+    "model_name": "MobileNetV3-Small",
+    "backend": "XNNPACK",
+    "image_size": 224,
+    "class_names": [
+        "def_front",
+        "ok_front"
+    ]
+}

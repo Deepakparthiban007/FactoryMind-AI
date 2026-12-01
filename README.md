@@ -1,1 +1,0 @@
-# FactoryMind-AI
